@@ -1,0 +1,13 @@
+# Virtual Environment
+venv/
+*.env
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Data files (if large or private)
+# *.csv
